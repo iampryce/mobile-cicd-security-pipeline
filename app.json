@@ -19,6 +19,11 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "1658a9d7-5e75-4c76-b353-881fdf4413d3"
+      }
     }
   }
 }
