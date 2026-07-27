@@ -1,0 +1,11 @@
+appId: com.iampryce.mobiledemoapp
+---
+- launchApp
+- assertVisible:
+    id: "counter-text"
+    text: "Count: 0"
+- tapOn:
+    id: "increment-button"
+- assertVisible:
+    id: "counter-text"
+    text: "Count: 1"
