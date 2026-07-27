@@ -25,26 +25,8 @@ Repo: https://github.com/iampryce/mobile-cicd-security-pipeline
 ---
 
 # Architecture
+![Architecture Diagram](screenshots/architecture-diagram.drawio.png)
 
-```text
-Developer
-    ↓
-git push (main or PR)
-    ↓
-GitHub Actions: CI workflow triggered
-    ↓
-Lint (ESLint)
-    ↓
-Dependency Security Scan (Snyk)
-    ↓
-EAS Build (Android, main only)
-    ↓
-Download build artifact (.apk)
-    ↓
-Maestro Cloud: smoke test against the APK on a real device
-    ↓
-[Conceptual] Store submission
-```
 
 Separately, **Dependabot** scans the npm manifest on a weekly schedule (or
 on demand) and opens one pull request per outdated dependency, independent
