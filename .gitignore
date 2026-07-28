@@ -42,3 +42,4 @@ yarn-error.*
 
 # Claude Code local session state
 .claude/
+SESSION_SUMMARY.md
